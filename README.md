@@ -1,16 +1,15 @@
-## Hi there 👋
+# Nubaid Kaosar
 
-<!--
-**NubaidKaosar/NubaidKaosar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student at the University of Western Australia and co-founder of ICEMODZ. Exploring how Python and AI can support mechanical engineering.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AI-assisted engineering, predictive maintenance, machine learning, and mechanical design optimisation.
+
+## Learning
+
+Kaggle Python course completed with AI assistance.
+
+## Portfolio
+
+This space will document engineering projects, including methods, results, and how AI tools were used and independently checked.
